@@ -9,3 +9,15 @@ Amy wants to scoop other fact-checkers. She keeps TPT open on a second screen at
 ## Unique Angle Hunter
 
 Bill is writing about a congressman who's under particular scrutiny today. With so much attention on him already, Bill's looking for a fresh angle. He uses TPT's Related Terms to surface entities that are evidently getting mentioned alongside the congressman, but perhaps haven't been fully explored by other fact-checkers. Exploratory network tools are most important to him.
+
+## Making Decisions
+
+Kingsley is a fact checker who wants to make good decisions about what phrases to spend time researching and fact checking.  He is less interested in scoops or breaking news, and more focused on impact: what are people talking about? What questions should people who watched the news last night be asking?  It's his job to help get them answers and hold pundits accountable.  He uses TPT to get a sense of the most salient talking points from the night before.  What topics were discussed?  What claims were made?  He is probably interested in prime time slots more than the midnight hours.
+
+## Historic Forensic Analysis Seed Randomization
+
+Quincé Pickerson is tired. More tired than she has ever been in her entire life and it is unclear why. She got a normal amount of sleep, ate a normal breakfast, and got to work at a normal time. Nevertheless she has a job to do and she is nothing if not a professional. Quincé flicks her wrist to boots up BraniOS, sighs deeply, and enters the simulation.
+
+The blur fades from her eyes; she is sitting at a desk, her hands are now resting on an ancient keyboard and mouse.  Her gaze scans the newsroom, past the shadowy static figures over to the clock on the wall -- 12:59 PM, January 12, 2019 just like always.  As the clock ticks to the top of the hour Quincé opens a new tab and watches the words stream in the Talking Point Tracker.  She activates her recording implant, scans the output, and after a few moments the world fades back to the colorful pastilles that define 2499 deco.
+
+Quincé is part of the time traveling division of Seventh Earth Government, and it is her job to figure out exactly what universe her now-ex-partner escaped to with the plans for the Jorgon Star. She uses the frequency graphs of TPT in order to generate universal signatures and catalogue the multiverse. Every universe has a slightly different term histogram, and the seed collapses at the same time in 2019.
