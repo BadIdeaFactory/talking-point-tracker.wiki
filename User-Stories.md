@@ -14,6 +14,10 @@ Bill is writing about a congressman who's under particular scrutiny today. With 
 
 Kingsley is a fact checker who wants to make good decisions about what phrases to spend time researching and fact checking.  He is less interested in scoops or breaking news, and more focused on impact: what are people talking about? What questions should people who watched the news last night be asking?  It's his job to help get them answers and hold pundits accountable.  He uses TPT to get a sense of the most salient talking points from the night before.  What topics were discussed?  What claims were made?  He is probably interested in prime time slots more than the midnight hours.
 
+## Gamer
+
+MasterChef69 is a games-person who thinks mainly in glowing orbs and controller button sequences. They appreciate that words fall from the top of the window as the words are said and that they can shoot the words and sound effects make a rhythm when they do.
+
 ## Historic Forensic Analysis Seed Randomization
 
 Quincé Pickerson is tired. More tired than she has ever been in her entire life and it is unclear why. She got a normal amount of sleep, ate a normal breakfast, and got to work at a normal time. Nevertheless she has a job to do and she is nothing if not a professional. Quincé flicks her wrist to boots up BraniOS, sighs deeply, and enters the simulation.
